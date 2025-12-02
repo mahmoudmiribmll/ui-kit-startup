@@ -4,7 +4,7 @@ A minimal React component library template built with modern tooling. Use this a
 
 ## Features
 
-- **React 19** - Latest React with concurrent features
+- **React 19** - Latest React with concurrent features.
 - **TypeScript 5.8** - Full type safety
 - **Tailwind CSS v4** - Utility-first styling with design tokens
 - **Storybook 10** - Component documentation and visual testing
